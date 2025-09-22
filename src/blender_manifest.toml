@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+# Example of manifest file for a Blender extension
+# Change the values according to your extension
+id = "mesh_attribute_utils"
+version = "0.1.0"
+name = "Mesh Attribute Utils"
+tagline = "Easily view and edit custom mesh attributes"
+maintainer = "Hannah Pascal-Noël <hello@hannah.computer>"
+type = "add-on"
+
+# website = "https://extensions.blender.org/add-ons/my-example-package/"
+
+# https://docs.blender.org/manual/en/dev/advanced/extensions/tags.html
+tags = ["Mesh"]
+
+blender_version_min = "4.5.3"
+
+license = ["SPDX:GPL-3.0-or-later"]

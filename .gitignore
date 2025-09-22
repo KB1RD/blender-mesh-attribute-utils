@@ -1,0 +1,7 @@
+.venv
+.idea
+*.blend
+*.blend1
+*.zip
+__pycache__
+.DS_Store
