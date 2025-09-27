@@ -3,7 +3,7 @@ schema_version = "1.0.0"
 # Example of manifest file for a Blender extension
 # Change the values according to your extension
 id = "mesh_attribute_utils"
-version = "0.1.0"
+version = "0.2.0"
 name = "Mesh Attribute Utils"
 tagline = "Easily view and edit custom mesh attributes"
 maintainer = "Hannah Pascal-Noël <hello@hannah.computer>"
